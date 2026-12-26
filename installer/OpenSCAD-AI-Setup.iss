@@ -78,7 +78,7 @@ Source: "install-codex.bat"; DestDir: "{tmp}"; Flags: ignoreversion deleteafteri
 
 [Icons]
 Name: "{autoprograms}\{#MyAppName}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\app_icon.ico"
-Name: "{autoprograms}\{#MyAppName}\{cm:WebStudioLink}"; Filename: "https://serdevir91.github.io/openscad-ai/"
+Name: "{autoprograms}\{#MyAppName}\{cm:WebStudioLink}"; Filename: "https://erdevirlabs.com/openscad-ai/"
 Name: "{autoprograms}\{#MyAppName}\GitHub Repository"; Filename: "{#MyAppURL}"
 Name: "{autoprograms}\{#MyAppName}\{cm:UninstallLink}"; Filename: "{uninstallexe}"
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; IconFilename: "{app}\app_icon.ico"; Tasks: desktopicon

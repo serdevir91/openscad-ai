@@ -9,7 +9,7 @@
     "type": "git",
     "url": "https://github.com/serdevir91/openscad-ai.git"
   },
-  "homepage": "https://serdevir91.github.io/openscad-ai/",
+  "homepage": "https://erdevirlabs.com/openscad-ai/",
   "engines": {
     "node": ">=20"
   },

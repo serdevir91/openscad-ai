@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://serdevir91.github.io/openscad-ai/"><strong>Launch the live web studio</strong></a> ·
+  <a href="https://erdevirlabs.com/openscad-ai/"><strong>Launch the live web studio</strong></a> ·
   <a href="#features">Features</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#connections">Connections</a> ·
@@ -18,14 +18,14 @@
 </p>
 
 <p align="center">
-  <a href="https://serdevir91.github.io/openscad-ai/"><img alt="Live demo" src="https://img.shields.io/badge/demo-open_in_browser-0284c7?style=for-the-badge"></a>
+  <a href="https://erdevirlabs.com/openscad-ai/"><img alt="Live demo" src="https://img.shields.io/badge/demo-open_in_browser-0284c7?style=for-the-badge"></a>
   <a href="https://github.com/serdevir91/openscad-ai/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/serdevir91/openscad-ai/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://github.com/serdevir91/openscad-ai/actions/workflows/pages.yml"><img alt="Web studio" src="https://github.com/serdevir91/openscad-ai/actions/workflows/pages.yml/badge.svg"></a>
 </p>
 
 ## Live web studio
 
-Open the **[interactive browser demo](https://serdevir91.github.io/openscad-ai/)** to generate 3D CAD designs from text or reference sketches, adjust detected parameters, compile real geometry with OpenSCAD WebAssembly, inspect it in Three.js, and export SCAD, STL, 3MF, STEP, or PNG files.
+Open the **[interactive browser demo](https://erdevirlabs.com/openscad-ai/)** to generate 3D CAD designs from text or reference sketches, adjust detected parameters, compile real geometry with OpenSCAD WebAssembly, inspect it in Three.js, and export SCAD, STL, 3MF, STEP, or PNG files.
 
 - Web Studio offers six provider options: Google Gemini, OpenAI, Anthropic, OpenRouter, Ollama, and a custom OpenAI-compatible endpoint. API keys are stored in browser `localStorage` and sent directly to the chosen provider.
 - The official headless OpenSCAD engine runs via WebAssembly inside web workers. Geometry is compiled and validated locally in the browser tab.

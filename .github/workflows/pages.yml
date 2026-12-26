@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -29,6 +29,12 @@ jobs:
         run: npm test
       - name: Build web studio with OpenSCAD WebAssembly
         run: npm run build:web
+      # erdevirlabs.com/openscad-ai/ is a copy of this branch.
+      - name: Publish the build to the site branch
+        run: |
+          cp -r dist /tmp/site && cd /tmp/site && git init -q -b site && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Build of $GITHUB_SHA"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" site
       - uses: actions/configure-pages@v5
         with:
           enablement: true
